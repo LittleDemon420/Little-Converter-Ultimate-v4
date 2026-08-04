@@ -34,4 +34,7 @@
 
 ## 📦 Instalación y Uso
 
-No requiere proceso de compilación ni dependencias complejas de Node.js.
+Descargar archivo .html y abrirlo
+
+<img width="1359" height="673" alt="Captura de pantalla 2026-08-04 232038" src="https://github.com/user-attachments/assets/e60481c2-61d9-436b-9f7c-65ee32a22da7" />
+
