@@ -2,8 +2,6 @@
 
 > **El Convertidor Imposible de Romper.** Conversión de archivos rápida, visual y 100% en el cliente.
 
-![Little Converter Ultimate Banner](https://via.placeholder.com/1200x400/030712/a855f7?text=Little+Converter+Ultimate)
-
 ---
 
 ## 🚀 Descripción
